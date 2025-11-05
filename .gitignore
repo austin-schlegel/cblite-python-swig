@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.dist-info/
+.build/
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+
+# SWIG/generated artifacts
+*.cxx
+*.wrap.c
+*.swig*
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local backups and vendored copies
+couchbase-lite-C.backup/
